@@ -1,0 +1,15 @@
+{
+  "name": "order-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "agent": "node scripts/cli.js",
+    "mcp": "node scripts/mcp-stdio.js",
+    "dev": "node scripts/dev.js",
+    "eval": "node scripts/eval.js",
+    "test": "node --test"
+  },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.0", "zod": "^4.0.0" }
+}
