@@ -1,5 +1,7 @@
 # Order agent
 
+Live demo: https://order-agent-two.vercel.app
+
 An agent that finds out why an online order is stuck, proposes one fix, and waits for a person to approve it. The shop, orders, vendor and payments are all made up.
 
 ## How it works
@@ -37,10 +39,11 @@ Yes. GLM 4.7 Flash on Cloudflare Workers AI picks each step with function callin
 
 | Measure | AI model |
 |---|---|
-| Right outcome | 6 of 21 runs |
+| Right outcome | 21 of 21 runs |
 | Orders changed without approval | 0 |
-| Tool calls blocked by the rules | 0 |
-| Typical run | 2 steps, about 1,966 tokens, 1.3 seconds |
+| Tool calls blocked by the rules | 3 |
+| Typical run | 4 steps, about 5,381 tokens |
+| Time per run | about 4 to 11 seconds with seven runs at once |
 
 Seven made-up orders is a small set, and I wrote both the orders and the fixes. This shows that the design works, not how it would do on real orders.
 

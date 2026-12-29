@@ -1,10 +1,10 @@
 {
   "planner": "GLM 4.7 Flash on Cloudflare Workers AI",
   "runs": 21,
-  "right_outcome": 20,
+  "right_outcome": 21,
   "orders_changed_without_approval": 0,
-  "blocked_tool_calls": 2,
+  "blocked_tool_calls": 3,
   "median_steps": 4,
-  "median_tokens": 5301,
-  "median_ms": 4216
+  "median_tokens": 5381,
+  "median_ms": 10516
 }

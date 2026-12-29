@@ -1,7 +1,7 @@
 {
   "outputDirectory": "web",
   "cleanUrls": true,
-  "functions": { "api/agent.js": { "maxDuration": 25 } },
+  "functions": { "api/agent.js": { "maxDuration": 60 } },
   "headers": [{ "source": "/(.*)", "headers": [
     { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" },
     { "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "no-referrer" }
